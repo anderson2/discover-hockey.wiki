@@ -1,4 +1,4 @@
-Welcome to the discover-hockey wiki!
+### Welcome to the discover-hockey wiki!
 
 # Discover Hockey App 
 
